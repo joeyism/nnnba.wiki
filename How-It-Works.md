@@ -1,4 +1,8 @@
 * [Getting the data](#getting-the-data)
+* [Cleaning](#cleaning)
+* [Modeling](#modeling)
+* [Shortcomings](#shortcomings)
+* [Contribution](#contribution)
 
 # Getting the data
 The data is gathered from three different places: [NBA.com Stats](http://stats.nba.com), [Basketball Reference](http://basketball-reference.com/), and [hoopshype](http://hoopshype.com/). 
