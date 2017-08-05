@@ -1,3 +1,5 @@
+# How It Works
+
 * [Getting the data](#getting-the-data)
 * [Cleaning](#cleaning)
 * [Modeling](#modeling)
